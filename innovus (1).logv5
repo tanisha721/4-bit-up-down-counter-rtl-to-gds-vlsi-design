@@ -1,0 +1,636 @@
+[10/13 03:17:38      0s] 
+[10/13 03:17:38      0s] Cadence Innovus(TM) Implementation System.
+[10/13 03:17:38      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[10/13 03:17:38      0s] 
+[10/13 03:17:38      0s] Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
+[10/13 03:17:38      0s] Options:	
+[10/13 03:17:38      0s] Date:		Mon Oct 13 03:17:38 2025
+[10/13 03:17:38      0s] Host:		N8 (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (12cores*20cpus*12th Gen Intel(R) Core(TM) i7-12700 25600KB)
+[10/13 03:17:38      0s] OS:		Red Hat Enterprise Linux release 8.7 (Ootpa)
+[10/13 03:17:38      0s] 
+[10/13 03:17:38      0s] License:
+[10/13 03:17:38      0s] 		[03:17:38.074673] Configured Lic search path (21.01-s002): 5280@192.168.0.18
+
+[10/13 03:17:38      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[10/13 03:17:38      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[10/13 03:17:45      6s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+[10/13 03:17:46      7s] @(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+[10/13 03:17:46      7s] @(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+[10/13 03:17:46      7s] @(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+[10/13 03:17:46      7s] @(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+[10/13 03:17:46      7s] @(#)CDS: CPE v21.15-s076
+[10/13 03:17:46      7s] @(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+[10/13 03:17:46      7s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[10/13 03:17:46      7s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[10/13 03:17:46      7s] @(#)CDS: RCDB 11.15.0
+[10/13 03:17:46      7s] @(#)CDS: STYLUS 21.12-s013_1 (08/15/2022 08:25 PDT)
+[10/13 03:17:46      7s] @(#)CDS: SystemPlanner-21.15Rel-8720 (21.15) (2022-08-22 18:31:54+0800)
+[10/13 03:17:46      7s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_24553_N8_user_nhF9Ms.
+
+[10/13 03:17:46      7s] Change the soft stacksize limit to 0.2%RAM (31 mbytes). Set global soft_stack_size_limit to change the value.
+[10/13 03:17:47      8s] 
+[10/13 03:17:47      8s] **INFO:  MMMC transition support version v31-84 
+[10/13 03:17:47      8s] 
+[10/13 03:17:47      8s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[10/13 03:17:47      8s] <CMD> suppressMessage ENCEXT-2799
+[10/13 03:17:47      8s] <CMD> getVersion
+[10/13 03:17:48      8s] [INFO] Loading PVS 22.20 fill procedures
+[10/13 03:17:48      9s] <CMD> win
+[10/13 03:18:01     10s] <CMD> encMessage warning 0
+[10/13 03:18:01     10s] Suppress "**WARN ..." messages.
+[10/13 03:18:01     10s] <CMD> encMessage debug 0
+[10/13 03:18:01     10s] <CMD> is_common_ui_mode
+[10/13 03:18:01     10s] <CMD> restoreDesign /home/user/tanisha123/counter_route_postR.enc.dat counter
+[10/13 03:18:01     10s] #% Begin load design ... (date=10/13 03:18:01, mem=1017.0M)
+[10/13 03:18:02     10s] Set Default Input Pin Transition as 0.1 ps.
+[10/13 03:18:02     10s] Loading design 'counter' saved by 'Innovus' '21.15-s110_1' on 'Sat Oct 11 03:07:04 2025'.
+[10/13 03:18:02     10s] % Begin Load MMMC data ... (date=10/13 03:18:02, mem=1019.4M)
+[10/13 03:18:02     10s] % End Load MMMC data ... (date=10/13 03:18:02, total cpu=0:00:00.0, real=0:00:00.0, peak res=1020.2M, current mem=1020.2M)
+[10/13 03:18:02     10s] 
+[10/13 03:18:02     10s] Loading LEF file /home/user/tanisha123/counter_route_postR.enc.dat/libs/lef/gsclib090_translated.lef ...
+[10/13 03:18:02     10s] **WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+[10/13 03:18:02     10s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[10/13 03:18:02     10s] **WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+[10/13 03:18:02     10s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[10/13 03:18:02     10s] Set DBUPerIGU to M2 pitch 580.
+[10/13 03:18:02     10s] 
+[10/13 03:18:02     10s] Loading LEF file /home/user/tanisha123/counter_route_postR.enc.dat/libs/lef/gsclib090_translated_ref.lef ...
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Oxide' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Poly' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Nhvt' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Nimp' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Phvt' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Pimp' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Nzvt' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'SiProt' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Cont' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Metal1' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Via1' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Metal2' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Via2' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Metal3' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Via3' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Metal4' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Via4' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Metal5' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Via5' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Metal6' has been found in the database. Its content except ANTENNA* data will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
+[10/13 03:18:02     10s] **WARN: (EMS-27):	Message (IMPLF-119) has exceeded the current message display limit of 20.
+[10/13 03:18:02     10s] To increase the message display limit, refer to the product command reference manual.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA1X' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA1V' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA1H' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA1XR90' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA1_2CUT_E' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA1_2CUT_W' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA1_2CUT_N' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA1_2CUT_S' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA1_2X2CUT' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA2X' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA2H' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA2V' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA2XR90' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA2TOS' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA2TOS_S' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA2TOS_N' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA2_2CUT_N' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA2_2CUT_S' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA2_2CUT_E' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **ERROR: (IMPLF-223):	The LEF via 'VIA2_2CUT_W' definition already exists in the database. The current definition will be ignored. Ensure that you have not specified duplicate LEF files or LEF files with duplicate via definition.
+Type 'man IMPLF-223' for more detail.
+[10/13 03:18:02     10s] **WARN: (EMS-27):	Message (IMPLF-223) has exceeded the current message display limit of 20.
+[10/13 03:18:02     10s] To increase the message display limit, refer to the product command reference manual.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'VIA1ARRAY' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'VIA2ARRAY' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'VIA3ARRAY' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'VIA4ARRAY' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'VIA5ARRAY' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'VIA6ARRAY' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'VIA7ARRAY' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'VIA8ARRAY' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'M9_M8v' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'M8_M7v' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'M7_M6v' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'M6_M5v' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'M5_M4v' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'M4_M3v' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'M3_M2v' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'M2_M1v' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'M1_POv' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'M1_DIFF' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'M1_PSUB' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (IMPLF-151):	The viaRule 'M1_PIMP' has been defined, the content will be skipped.
+[10/13 03:18:02     10s] **WARN: (EMS-27):	Message (IMPLF-151) has exceeded the current message display limit of 20.
+[10/13 03:18:02     10s] To increase the message display limit, refer to the product command reference manual.
+[10/13 03:18:02     10s] **WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+[10/13 03:18:02     10s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[10/13 03:18:02     10s] **WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+[10/13 03:18:02     10s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'OAI2BB1X4' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'OA22X2' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'NAND3X8' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'SDFFRX4' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'TLATSRX1' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'OAI2BB1X1' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'DLY4X1' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'ADDFX4' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'CLKAND2X12' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'MXI3XL' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'NAND3X6' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'SDFFRX2' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'MX3X1' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'SDFFSRHQX1' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'OAI33XL' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'TLATSRX4' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'DFFHQX4' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'AOI221X2' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'ADDFX2' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-58):	MACRO 'AOI22XL' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-58' for more detail.
+[10/13 03:18:02     10s] **WARN: (EMS-27):	Message (IMPLF-58) has exceeded the current message display limit of 20.
+[10/13 03:18:02     10s] To increase the message display limit, refer to the product command reference manual.
+[10/13 03:18:02     10s] **WARN: (IMPLF-61):	487 duplicated MACRO definitions have been found in the LEF file(s). Their content except DENSITY and PIN ANTENNA* data, and certain properties, have been ignored.
+[10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[10/13 03:18:02     10s] Type 'man IMPLF-61' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/13 03:18:02     10s] Type 'man IMPLF-200' for more detail.
+[10/13 03:18:02     10s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[10/13 03:18:02     10s] Loading view definition file from /home/user/tanisha123/counter_route_postR.enc.dat/viewDefinition.tcl
+[10/13 03:18:02     10s] Reading slow_timing timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/slow.lib' ...
+[10/13 03:18:02     10s] Read 479 cells in library 'slow' 
+[10/13 03:18:02     10s] Reading fast_timing timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/fast.lib' ...
+[10/13 03:18:02     10s] Read 479 cells in library 'fast' 
+[10/13 03:18:02     10s] Ending "PreSetAnalysisView" (total cpu=0:00:00.4, real=0:00:00.0, peak res=1098.7M, current mem=1042.2M)
+[10/13 03:18:02     10s] *** End library_loading (cpu=0.01min, real=0.00min, mem=33.0M, fe_cpu=0.18min, fe_real=0.40min, fe_mem=1062.8M) ***
+[10/13 03:18:02     10s] % Begin Load netlist data ... (date=10/13 03:18:02, mem=1042.2M)
+[10/13 03:18:02     10s] *** Begin netlist parsing (mem=1062.8M) ***
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[10/13 03:18:02     10s] Type 'man IMPVL-159' for more detail.
+[10/13 03:18:02     10s] **WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+[10/13 03:18:02     10s] To increase the message display limit, refer to the product command reference manual.
+[10/13 03:18:02     10s] Created 479 new cells from 2 timing libraries.
+[10/13 03:18:02     10s] Reading netlist ...
+[10/13 03:18:02     10s] Backslashed names will retain backslash and a trailing blank character.
+[10/13 03:18:02     10s] Reading verilogBinary netlist '/home/user/tanisha123/counter_route_postR.enc.dat/counter.v.bin'
+[10/13 03:18:02     10s] 
+[10/13 03:18:02     10s] *** Memory Usage v#1 (Current mem = 1069.777M, initial mem = 491.863M) ***
+[10/13 03:18:02     10s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1069.8M) ***
+[10/13 03:18:02     10s] % End Load netlist data ... (date=10/13 03:18:02, total cpu=0:00:00.0, real=0:00:00.0, peak res=1056.2M, current mem=1056.2M)
+[10/13 03:18:02     10s] Top level cell is counter.
+[10/13 03:18:02     11s] Hooked 958 DB cells to tlib cells.
+[10/13 03:18:02     11s] Ending "BindLib:" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1065.9M, current mem=1065.9M)
+[10/13 03:18:02     11s] Starting recursive module instantiation check.
+[10/13 03:18:02     11s] No recursion found.
+[10/13 03:18:02     11s] Building hierarchical netlist for Cell counter ...
+[10/13 03:18:02     11s] *** Netlist is unique.
+[10/13 03:18:02     11s] Setting Std. cell height to 5220 DBU (smallest netlist inst).
+[10/13 03:18:02     11s] ** info: there are 967 modules.
+[10/13 03:18:02     11s] ** info: there are 24 stdCell insts.
+[10/13 03:18:02     11s] 
+[10/13 03:18:02     11s] *** Memory Usage v#1 (Current mem = 1115.191M, initial mem = 491.863M) ***
+[10/13 03:18:02     11s] *info: set bottom ioPad orient R0
+[10/13 03:18:02     11s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/13 03:18:02     11s] Type 'man IMPFP-3961' for more detail.
+[10/13 03:18:02     11s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/13 03:18:02     11s] Type 'man IMPFP-3961' for more detail.
+[10/13 03:18:02     11s] Horizontal Layer M1 offset = 290 (derived)
+[10/13 03:18:02     11s] Vertical Layer M2 offset = 290 (derived)
+[10/13 03:18:02     11s] Start create_tracks
+[10/13 03:18:02     11s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[10/13 03:18:02     11s] Loading preference file /home/user/tanisha123/counter_route_postR.enc.dat/gui.pref.tcl ...
+[10/13 03:18:02     11s] **WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
+[10/13 03:18:02     11s] Type 'man IMPOPT-3602' for more detail.
+[10/13 03:18:02     11s] Effort level <high> specified for reg2reg path_group
+[10/13 03:18:02     11s] #WARNING (NRIF-90) Option setNanoRouteMode -routeBottomRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -bottomRoutingLayer instead.
+[10/13 03:18:02     11s] #WARNING (NRIF-91) Option setNanoRouteMode -routeTopRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -topRoutingLayer instead.
+[10/13 03:18:02     11s] addRing command will ignore shorts while creating rings.
+[10/13 03:18:02     11s] addRing command will disallow rings to go over rows.
+[10/13 03:18:02     11s] addRing command will consider rows while creating rings.
+[10/13 03:18:02     11s] The ring targets are set to core/block ring wires.
+[10/13 03:18:02     11s] addStripe will allow jog to connect padcore ring and block ring.
+[10/13 03:18:02     11s] 
+[10/13 03:18:02     11s] Stripes will not extend to closest target.
+[10/13 03:18:02     11s] When breaking rings, the power planner will consider the existence of blocks.
+[10/13 03:18:02     11s] addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+[10/13 03:18:02     11s] The entire stripe set will break at the domain if one of the nets is not in the domain.
+[10/13 03:18:02     11s] Stripes will not be created over regions without power planning wires.
+[10/13 03:18:02     11s] Offset for stripe breaking is set to 0.
+[10/13 03:18:02     11s] Stripes will stop at the boundary of the specified area.
+[10/13 03:18:02     11s] The power planner will set stripe antenna targets to none (no trimming allowed).
+[10/13 03:18:02     11s] Change floorplan default-technical-site to 'gsclib090site'.
+[10/13 03:18:03     11s] Extraction setup Delayed 
+[10/13 03:18:03     11s] *Info: initialize multi-corner CTS.
+[10/13 03:18:03     11s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1337.3M, current mem=1095.4M)
+[10/13 03:18:03     11s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[10/13 03:18:03     11s] 
+[10/13 03:18:03     11s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[10/13 03:18:03     11s] Summary for sequential cells identification: 
+[10/13 03:18:03     11s]   Identified SBFF number: 112
+[10/13 03:18:03     11s]   Identified MBFF number: 0
+[10/13 03:18:03     11s]   Identified SB Latch number: 0
+[10/13 03:18:03     11s]   Identified MB Latch number: 0
+[10/13 03:18:03     11s]   Not identified SBFF number: 8
+[10/13 03:18:03     11s]   Not identified MBFF number: 0
+[10/13 03:18:03     11s]   Not identified SB Latch number: 0
+[10/13 03:18:03     11s]   Not identified MB Latch number: 0
+[10/13 03:18:03     11s]   Number of sequential cells which are not FFs: 32
+[10/13 03:18:03     11s] Total number of combinational cells: 317
+[10/13 03:18:03     11s] Total number of sequential cells: 152
+[10/13 03:18:03     11s] Total number of tristate cells: 10
+[10/13 03:18:03     11s] Total number of level shifter cells: 0
+[10/13 03:18:03     11s] Total number of power gating cells: 0
+[10/13 03:18:03     11s] Total number of isolation cells: 0
+[10/13 03:18:03     11s] Total number of power switch cells: 0
+[10/13 03:18:03     11s] Total number of pulse generator cells: 0
+[10/13 03:18:03     11s] Total number of always on buffers: 0
+[10/13 03:18:03     11s] Total number of retention cells: 0
+[10/13 03:18:03     11s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[10/13 03:18:03     11s] Total number of usable buffers: 16
+[10/13 03:18:03     11s] List of unusable buffers:
+[10/13 03:18:03     11s] Total number of unusable buffers: 0
+[10/13 03:18:03     11s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[10/13 03:18:03     11s] Total number of usable inverters: 19
+[10/13 03:18:03     11s] List of unusable inverters:
+[10/13 03:18:03     11s] Total number of unusable inverters: 0
+[10/13 03:18:03     11s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[10/13 03:18:03     11s] Total number of identified usable delay cells: 8
+[10/13 03:18:03     11s] List of identified unusable delay cells:
+[10/13 03:18:03     11s] Total number of identified unusable delay cells: 0
+[10/13 03:18:03     11s] 
+[10/13 03:18:03     11s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[10/13 03:18:03     11s] 
+[10/13 03:18:03     11s] TimeStamp Deleting Cell Server Begin ...
+[10/13 03:18:03     11s] 
+[10/13 03:18:03     11s] TimeStamp Deleting Cell Server End ...
+[10/13 03:18:03     11s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1346.0M, current mem=1345.9M)
+[10/13 03:18:03     11s] 
+[10/13 03:18:03     11s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[10/13 03:18:03     11s] Summary for sequential cells identification: 
+[10/13 03:18:03     11s]   Identified SBFF number: 112
+[10/13 03:18:03     11s]   Identified MBFF number: 0
+[10/13 03:18:03     11s]   Identified SB Latch number: 0
+[10/13 03:18:03     11s]   Identified MB Latch number: 0
+[10/13 03:18:03     11s]   Not identified SBFF number: 8
+[10/13 03:18:03     11s]   Not identified MBFF number: 0
+[10/13 03:18:03     11s]   Not identified SB Latch number: 0
+[10/13 03:18:03     11s]   Not identified MB Latch number: 0
+[10/13 03:18:03     11s]   Number of sequential cells which are not FFs: 32
+[10/13 03:18:03     11s] 
+[10/13 03:18:03     11s] Trim Metal Layers:
+[10/13 03:18:03     11s]  Visiting view : setup
+[10/13 03:18:03     11s]    : PowerDomain = none : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[10/13 03:18:03     11s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[10/13 03:18:03     11s]  Visiting view : hold
+[10/13 03:18:03     11s]    : PowerDomain = none : Weighted F : unweighted  = 12.10 (1.000) with rcCorner = 0
+[10/13 03:18:03     11s]    : PowerDomain = none : Weighted F : unweighted  = 11.00 (1.000) with rcCorner = -1
+[10/13 03:18:03     11s] 
+[10/13 03:18:03     11s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[10/13 03:18:03     11s] 
+[10/13 03:18:03     11s] TimeStamp Deleting Cell Server Begin ...
+[10/13 03:18:03     11s] 
+[10/13 03:18:03     11s] TimeStamp Deleting Cell Server End ...
+[10/13 03:18:03     11s] Reading floorplan file - /home/user/tanisha123/counter_route_postR.enc.dat/counter.fp.gz (mem = 1365.3M).
+[10/13 03:18:03     11s] % Begin Load floorplan data ... (date=10/13 03:18:03, mem=1347.9M)
+[10/13 03:18:03     11s] *info: reset 29 existing net BottomPreferredLayer and AvoidDetour
+[10/13 03:18:03     11s] Deleting old partition specification.
+[10/13 03:18:03     11s] Set FPlanBox to (0 0 63220 58580)
+[10/13 03:18:03     11s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/13 03:18:03     11s] Type 'man IMPFP-3961' for more detail.
+[10/13 03:18:03     11s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/13 03:18:03     11s] Type 'man IMPFP-3961' for more detail.
+[10/13 03:18:03     11s] Horizontal Layer M1 offset = 290 (derived)
+[10/13 03:18:03     11s] Vertical Layer M2 offset = 290 (derived)
+[10/13 03:18:03     11s] Start create_tracks
+[10/13 03:18:03     11s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[10/13 03:18:03     11s]  ... processed partition successfully.
+[10/13 03:18:03     11s] Reading binary special route file /home/user/tanisha123/counter_route_postR.enc.dat/counter.fp.spr.gz (Created by Innovus v21.15-s110_1 on Sat Oct 11 03:07:04 2025, version: 1)
+[10/13 03:18:03     11s] Convert 0 swires and 0 svias from compressed groups
+[10/13 03:18:03     11s] 36 swires and 124 svias were compressed
+[10/13 03:18:03     11s] 36 swires and 124 svias were decompressed from small or sparse groups
+[10/13 03:18:03     11s] Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1347.9M, current mem=1347.9M)
+[10/13 03:18:03     11s] Extracting standard cell pins and blockage ...... 
+[10/13 03:18:03     11s] Pin and blockage extraction finished
+[10/13 03:18:03     11s] % End Load floorplan data ... (date=10/13 03:18:03, total cpu=0:00:00.0, real=0:00:00.0, peak res=1350.5M, current mem=1350.4M)
+[10/13 03:18:03     11s] Reading congestion map file /home/user/tanisha123/counter_route_postR.enc.dat/counter.route.congmap.gz ...
+[10/13 03:18:03     11s] % Begin Load SymbolTable ... (date=10/13 03:18:03, mem=1350.7M)
+[10/13 03:18:03     11s] routingBox: (0 0) (63220 58580)
+[10/13 03:18:03     11s] coreBox:    (16240 16240) (46980 42340)
+[10/13 03:18:03     11s] Un-suppress "**WARN ..." messages.
+[10/13 03:18:03     11s] % End Load SymbolTable ... (date=10/13 03:18:03, total cpu=0:00:00.0, real=0:00:00.0, peak res=1351.7M, current mem=1351.7M)
+[10/13 03:18:03     11s] Loading place ...
+[10/13 03:18:03     11s] % Begin Load placement data ... (date=10/13 03:18:03, mem=1351.7M)
+[10/13 03:18:03     11s] Reading placement file - /home/user/tanisha123/counter_route_postR.enc.dat/counter.place.gz.
+[10/13 03:18:03     11s] ** Reading stdCellPlacement_binary (Created by Innovus v21.15-s110_1 on Sat Oct 11 03:07:04 2025, version# 2) ...
+[10/13 03:18:03     11s] Read Views for adaptive view pruning ...
+[10/13 03:18:03     11s] Read 0 views from Binary DB for adaptive view pruning
+[10/13 03:18:03     11s] *** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1366.3M) ***
+[10/13 03:18:03     11s] Total net length = 3.250e+02 (1.545e+02 1.705e+02) (ext = 1.466e+02)
+[10/13 03:18:03     11s] % End Load placement data ... (date=10/13 03:18:03, total cpu=0:00:00.0, real=0:00:00.0, peak res=1352.5M, current mem=1352.5M)
+[10/13 03:18:03     11s] % Begin Load routing data ... (date=10/13 03:18:03, mem=1352.5M)
+[10/13 03:18:03     11s] Reading routing file - /home/user/tanisha123/counter_route_postR.enc.dat/counter.route.gz.
+[10/13 03:18:03     11s] Reading Innovus routing data (Created by Innovus v21.15-s110_1 on Sat Oct 11 03:07:04 2025 Format: 20.1) ...
+[10/13 03:18:03     11s] *** Total 29 nets are successfully restored.
+[10/13 03:18:03     11s] *** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1363.3M) ***
+[10/13 03:18:03     11s] % End Load routing data ... (date=10/13 03:18:03, total cpu=0:00:00.0, real=0:00:00.0, peak res=1353.8M, current mem=1353.2M)
+[10/13 03:18:03     11s] TAT_INFO: restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+[10/13 03:18:03     11s] Reading property file /home/user/tanisha123/counter_route_postR.enc.dat/counter.prop
+[10/13 03:18:03     11s] *** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1366.3M) ***
+[10/13 03:18:03     11s] Reading dirtyarea snapshot file /home/user/tanisha123/counter_route_postR.enc.dat/counter.db.da.gz (Create by Innovus v21.15-s110_1 on Sat Oct 11 03:07:04 2025, version: 4).
+[10/13 03:18:03     11s] Set Default Input Pin Transition as 0.1 ps.
+[10/13 03:18:03     11s] eee: readRCCornerMetaData, file read unsuccessful: /home/user/tanisha123/counter_route_postR.enc.dat/extraction/extractionMetaData.gz
+[10/13 03:18:03     11s] Extraction setup Started 
+[10/13 03:18:03     11s] 
+[10/13 03:18:03     11s] Trim Metal Layers:
+[10/13 03:18:03     11s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[10/13 03:18:03     11s] **WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
+[10/13 03:18:03     11s] Type 'man IMPEXT-6202' for more detail.
+[10/13 03:18:03     11s] Reading Capacitance Table File /home/user/tanisha123/counter_route_postR.enc.dat/libs/mmmc/gpdk090_9l.tch ...
+[10/13 03:18:03     11s] **ERROR: (IMPEXT-2715):	Syntax Error in line 1
+**ERROR: (IMPEXT-2677):	Multi-corner RC initialization is aborted because of previously-reported errors. Use the reason provided in the error message(s) to resolve this issue and use the set_analysis_view command to invoke multi-corner initialization again.
+Start generating vias ..
+[10/13 03:18:03     11s] #create default rule from bind_ndr_rule rule=0x7ff8091e7f50 0x7ff7f1844ff0
+[10/13 03:18:03     11s] ### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1
+[10/13 03:18:03     11s] #Skip building auto via since it is not turned on.
+[10/13 03:18:03     11s] Extracting standard cell pins and blockage ...... 
+[10/13 03:18:03     11s] Pin and blockage extraction finished
+[10/13 03:18:03     11s] Via generation completed.
+[10/13 03:18:03     11s] Extraction setup Started 
+[10/13 03:18:03     11s] 
+[10/13 03:18:03     11s] Trim Metal Layers:
+[10/13 03:18:03     11s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[10/13 03:18:03     11s] **WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
+[10/13 03:18:03     11s] Type 'man IMPEXT-6202' for more detail.
+[10/13 03:18:03     11s] Reading Capacitance Table File /home/user/tanisha123/counter_route_postR.enc.dat/libs/mmmc/gpdk090_9l.tch ...
+[10/13 03:18:03     11s] **ERROR: (IMPEXT-2715):	Syntax Error in line 1
+**ERROR: (IMPEXT-2677):	Multi-corner RC initialization is aborted because of previously-reported errors. Use the reason provided in the error message(s) to resolve this issue and use the set_analysis_view command to invoke multi-corner initialization again.
+% Begin Load power constraints ... (date=10/13 03:18:03, mem=1360.7M)
+[10/13 03:18:03     11s] % End Load power constraints ... (date=10/13 03:18:03, total cpu=0:00:00.0, real=0:00:00.0, peak res=1367.8M, current mem=1367.8M)
+[10/13 03:18:03     11s] % Begin load AAE data ... (date=10/13 03:18:03, mem=1381.7M)
+[10/13 03:18:04     12s] AAE DB initialization (MEM=1416.36 CPU=0:00:00.0 REAL=0:00:00.0) 
+[10/13 03:18:04     12s] % End load AAE data ... (date=10/13 03:18:04, total cpu=0:00:00.4, real=0:00:01.0, peak res=1388.3M, current mem=1388.3M)
+[10/13 03:18:04     12s] Restoring CCOpt config...
+[10/13 03:18:04     12s] 
+[10/13 03:18:04     12s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[10/13 03:18:04     12s] Summary for sequential cells identification: 
+[10/13 03:18:04     12s]   Identified SBFF number: 112
+[10/13 03:18:04     12s]   Identified MBFF number: 0
+[10/13 03:18:04     12s]   Identified SB Latch number: 0
+[10/13 03:18:04     12s]   Identified MB Latch number: 0
+[10/13 03:18:04     12s]   Not identified SBFF number: 8
+[10/13 03:18:04     12s]   Not identified MBFF number: 0
+[10/13 03:18:04     12s]   Not identified SB Latch number: 0
+[10/13 03:18:04     12s]   Not identified MB Latch number: 0
+[10/13 03:18:04     12s]   Number of sequential cells which are not FFs: 32
+[10/13 03:18:04     12s]  Visiting view : setup
+[10/13 03:18:04     12s]    : PowerDomain = none : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = -1
+[10/13 03:18:04     12s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[10/13 03:18:04     12s]  Visiting view : hold
+[10/13 03:18:04     12s]    : PowerDomain = none : Weighted F : unweighted  = 12.10 (1.000) with rcCorner = -1
+[10/13 03:18:04     12s]    : PowerDomain = none : Weighted F : unweighted  = 11.00 (1.000) with rcCorner = -1
+[10/13 03:18:04     12s] 
+[10/13 03:18:04     12s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[10/13 03:18:04     12s]   Extracting original clock gating for clk...
+[10/13 03:18:04     12s]     clock_tree clk contains 4 sinks and 0 clock gates.
+[10/13 03:18:04     12s]   Extracting original clock gating for clk done.
+[10/13 03:18:04     12s]   The skew group clk/constraint_sdc was created. It contains 4 sinks and 1 sources.
+[10/13 03:18:04     12s] Restoring CCOpt config done.
+[10/13 03:18:04     12s] 
+[10/13 03:18:04     12s] TimeStamp Deleting Cell Server Begin ...
+[10/13 03:18:04     12s] 
+[10/13 03:18:04     12s] TimeStamp Deleting Cell Server End ...
+[10/13 03:18:04     12s] 
+[10/13 03:18:04     12s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[10/13 03:18:04     12s] Summary for sequential cells identification: 
+[10/13 03:18:04     12s]   Identified SBFF number: 112
+[10/13 03:18:04     12s]   Identified MBFF number: 0
+[10/13 03:18:04     12s]   Identified SB Latch number: 0
+[10/13 03:18:04     12s]   Identified MB Latch number: 0
+[10/13 03:18:04     12s]   Not identified SBFF number: 8
+[10/13 03:18:04     12s]   Not identified MBFF number: 0
+[10/13 03:18:04     12s]   Not identified SB Latch number: 0
+[10/13 03:18:04     12s]   Not identified MB Latch number: 0
+[10/13 03:18:04     12s]   Number of sequential cells which are not FFs: 32
+[10/13 03:18:04     12s] Total number of combinational cells: 317
+[10/13 03:18:04     12s] Total number of sequential cells: 152
+[10/13 03:18:04     12s] Total number of tristate cells: 10
+[10/13 03:18:04     12s] Total number of level shifter cells: 0
+[10/13 03:18:04     12s] Total number of power gating cells: 0
+[10/13 03:18:04     12s] Total number of isolation cells: 0
+[10/13 03:18:04     12s] Total number of power switch cells: 0
+[10/13 03:18:04     12s] Total number of pulse generator cells: 0
+[10/13 03:18:04     12s] Total number of always on buffers: 0
+[10/13 03:18:04     12s] Total number of retention cells: 0
+[10/13 03:18:04     12s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[10/13 03:18:04     12s] Total number of usable buffers: 16
+[10/13 03:18:04     12s] List of unusable buffers:
+[10/13 03:18:04     12s] Total number of unusable buffers: 0
+[10/13 03:18:04     12s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[10/13 03:18:04     12s] Total number of usable inverters: 19
+[10/13 03:18:04     12s] List of unusable inverters:
+[10/13 03:18:04     12s] Total number of unusable inverters: 0
+[10/13 03:18:04     12s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[10/13 03:18:04     12s] Total number of identified usable delay cells: 8
+[10/13 03:18:04     12s] List of identified unusable delay cells:
+[10/13 03:18:04     12s] Total number of identified unusable delay cells: 0
+[10/13 03:18:04     12s] 
+[10/13 03:18:04     12s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[10/13 03:18:04     12s] 
+[10/13 03:18:04     12s] TimeStamp Deleting Cell Server Begin ...
+[10/13 03:18:04     12s] 
+[10/13 03:18:04     12s] TimeStamp Deleting Cell Server End ...
+[10/13 03:18:04     12s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+[10/13 03:18:04     12s] timing_enable_separate_device_slew_effect_sensitivities
+[10/13 03:18:04     12s] #% End load design ... (date=10/13 03:18:04, total cpu=0:00:01.8, real=0:00:03.0, peak res=1412.2M, current mem=1393.6M)
+[10/13 03:18:04     12s] 
+[10/13 03:18:04     12s] *** Summary of all messages that are not suppressed in this session:
+[10/13 03:18:04     12s] Severity  ID               Count  Summary                                  
+[10/13 03:18:04     12s] WARNING   IMPLF-151           41  The viaRule '%s' has been defined, the c...
+[10/13 03:18:04     12s] WARNING   IMPLF-58           487  MACRO '%s' has been found in the databas...
+[10/13 03:18:04     12s] WARNING   IMPLF-61             1  %d duplicated MACRO definitions have bee...
+[10/13 03:18:04     12s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[10/13 03:18:04     12s] ERROR     IMPLF-223          103  The LEF via '%s' definition already exis...
+[10/13 03:18:04     12s] WARNING   IMPLF-105            4  The layer '%s' specified in SAMENET spac...
+[10/13 03:18:04     12s] WARNING   IMPLF-119           27  LAYER '%s' has been found in the databas...
+[10/13 03:18:04     12s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[10/13 03:18:04     12s] WARNING   IMPEXT-6202          2  In addition to the technology file, the ...
+[10/13 03:18:04     12s] ERROR     IMPEXT-2677          2  Multi-corner RC initialization is aborte...
+[10/13 03:18:04     12s] ERROR     IMPEXT-2715          2  Syntax Error in line %d                  
+[10/13 03:18:04     12s] WARNING   IMPVL-159          958  Pin '%s' of cell '%s' is defined in LEF ...
+[10/13 03:18:04     12s] WARNING   IMPOPT-3602          1  The specified path group name %s is not ...
+[10/13 03:18:04     12s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[10/13 03:18:04     12s] *** Message Summary: 1527 warning(s), 107 error(s)
+[10/13 03:18:04     12s] 
+[10/13 03:18:04     12s] <CMD> setDrawView fplan
+[10/13 03:18:04     12s] <CMD> encMessage warning 1
+[10/13 03:18:04     12s] <CMD> encMessage debug 0
+[10/13 03:18:12     12s] <CMD> zoomBox 1.67250 2.15250 34.85150 18.97150
+[10/13 03:18:12     12s] <CMD> zoomBox 4.56350 2.74500 32.76550 17.04100
+[10/13 03:18:13     12s] <CMD> zoomBox -16.02000 -0.93350 47.54250 31.28750
+[10/13 03:18:27     14s] 
+--------------------------------------------------------------------------------
+Exiting Innovus on Mon Oct 13 03:18:27 2025
+  Total CPU time:     0:00:15
+  Total real time:    0:00:51
+  Peak memory (main): 1405.00MB
+
+[10/13 03:18:27     14s] 
+[10/13 03:18:27     14s] *** Memory Usage v#1 (Current mem = 1429.059M, initial mem = 491.863M) ***
+[10/13 03:18:27     14s] 
+[10/13 03:18:27     14s] *** Summary of all messages that are not suppressed in this session:
+[10/13 03:18:27     14s] Severity  ID               Count  Summary                                  
+[10/13 03:18:27     14s] WARNING   IMPLF-151           41  The viaRule '%s' has been defined, the c...
+[10/13 03:18:27     14s] WARNING   IMPLF-58           487  MACRO '%s' has been found in the databas...
+[10/13 03:18:27     14s] WARNING   IMPLF-61             1  %d duplicated MACRO definitions have bee...
+[10/13 03:18:27     14s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[10/13 03:18:27     14s] ERROR     IMPLF-223          103  The LEF via '%s' definition already exis...
+[10/13 03:18:27     14s] WARNING   IMPLF-105            4  The layer '%s' specified in SAMENET spac...
+[10/13 03:18:27     14s] WARNING   IMPLF-119           27  LAYER '%s' has been found in the databas...
+[10/13 03:18:27     14s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[10/13 03:18:27     14s] WARNING   IMPEXT-6202          2  In addition to the technology file, the ...
+[10/13 03:18:27     14s] ERROR     IMPEXT-2677          2  Multi-corner RC initialization is aborte...
+[10/13 03:18:27     14s] ERROR     IMPEXT-2715          2  Syntax Error in line %d                  
+[10/13 03:18:27     14s] WARNING   IMPVL-159          958  Pin '%s' of cell '%s' is defined in LEF ...
+[10/13 03:18:27     14s] WARNING   IMPOPT-3602          1  The specified path group name %s is not ...
+[10/13 03:18:27     14s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[10/13 03:18:27     14s] *** Message Summary: 1527 warning(s), 107 error(s)
+[10/13 03:18:27     14s] 
+[10/13 03:18:27     14s] --- Ending "Innovus" (totcpu=0:00:14.1, real=0:00:49.0, mem=1429.1M) ---
