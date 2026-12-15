@@ -104,5 +104,5 @@ Defines a 100MHz clock (10ns period) with a 50% duty cycle (rises at 0ns, falls 
 create_clock -name clk -period 10.0 -waveform {0 5} [get_ports clk]
 
 ## Author 
-Tanisha Singh
+Project Contributors
 B.tech Electronics and Communication Engineering

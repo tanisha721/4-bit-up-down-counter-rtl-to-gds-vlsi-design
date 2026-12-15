@@ -40,21 +40,21 @@
 [10/13 03:18:01     10s] Suppress "**WARN ..." messages.
 [10/13 03:18:01     10s] <CMD> encMessage debug 0
 [10/13 03:18:01     10s] <CMD> is_common_ui_mode
-[10/13 03:18:01     10s] <CMD> restoreDesign /home/user/tanisha123/counter_route_postR.enc.dat counter
+[10/13 03:18:01     10s] <CMD> restoreDesign /home/user/project/counter_route_postR.enc.dat counter
 [10/13 03:18:01     10s] #% Begin load design ... (date=10/13 03:18:01, mem=1017.0M)
 [10/13 03:18:02     10s] Set Default Input Pin Transition as 0.1 ps.
 [10/13 03:18:02     10s] Loading design 'counter' saved by 'Innovus' '21.15-s110_1' on 'Sat Oct 11 03:07:04 2025'.
 [10/13 03:18:02     10s] % Begin Load MMMC data ... (date=10/13 03:18:02, mem=1019.4M)
 [10/13 03:18:02     10s] % End Load MMMC data ... (date=10/13 03:18:02, total cpu=0:00:00.0, real=0:00:00.0, peak res=1020.2M, current mem=1020.2M)
 [10/13 03:18:02     10s] 
-[10/13 03:18:02     10s] Loading LEF file /home/user/tanisha123/counter_route_postR.enc.dat/libs/lef/gsclib090_translated.lef ...
+[10/13 03:18:02     10s] Loading LEF file /home/user/project/counter_route_postR.enc.dat/libs/lef/gsclib090_translated.lef ...
 [10/13 03:18:02     10s] **WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
 [10/13 03:18:02     10s] rule is neither a routing layer nor a cut layer. The rule is ignored.
 [10/13 03:18:02     10s] **WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
 [10/13 03:18:02     10s] rule is neither a routing layer nor a cut layer. The rule is ignored.
 [10/13 03:18:02     10s] Set DBUPerIGU to M2 pitch 580.
 [10/13 03:18:02     10s] 
-[10/13 03:18:02     10s] Loading LEF file /home/user/tanisha123/counter_route_postR.enc.dat/libs/lef/gsclib090_translated_ref.lef ...
+[10/13 03:18:02     10s] Loading LEF file /home/user/project/counter_route_postR.enc.dat/libs/lef/gsclib090_translated_ref.lef ...
 [10/13 03:18:02     10s] **WARN: (IMPLF-119):	LAYER 'Oxide' has been found in the database. Its content except ANTENNA* data will be ignored.
 [10/13 03:18:02     10s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
 [10/13 03:18:02     10s] Type 'man IMPLF-119' for more detail.
@@ -256,7 +256,7 @@ Type 'man IMPLF-223' for more detail.
 ##  Check design process and node:  
 ##  Both design process and tech node are not set.
 
-[10/13 03:18:02     10s] Loading view definition file from /home/user/tanisha123/counter_route_postR.enc.dat/viewDefinition.tcl
+[10/13 03:18:02     10s] Loading view definition file from /home/user/project/counter_route_postR.enc.dat/viewDefinition.tcl
 [10/13 03:18:02     10s] Reading slow_timing timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/slow.lib' ...
 [10/13 03:18:02     10s] Read 479 cells in library 'slow' 
 [10/13 03:18:02     10s] Reading fast_timing timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/fast.lib' ...
@@ -310,7 +310,7 @@ Type 'man IMPLF-223' for more detail.
 [10/13 03:18:02     10s] Created 479 new cells from 2 timing libraries.
 [10/13 03:18:02     10s] Reading netlist ...
 [10/13 03:18:02     10s] Backslashed names will retain backslash and a trailing blank character.
-[10/13 03:18:02     10s] Reading verilogBinary netlist '/home/user/tanisha123/counter_route_postR.enc.dat/counter.v.bin'
+[10/13 03:18:02     10s] Reading verilogBinary netlist '/home/user/project/counter_route_postR.enc.dat/counter.v.bin'
 [10/13 03:18:02     10s] 
 [10/13 03:18:02     10s] *** Memory Usage v#1 (Current mem = 1069.777M, initial mem = 491.863M) ***
 [10/13 03:18:02     10s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1069.8M) ***
@@ -336,7 +336,7 @@ Type 'man IMPLF-223' for more detail.
 [10/13 03:18:02     11s] Vertical Layer M2 offset = 290 (derived)
 [10/13 03:18:02     11s] Start create_tracks
 [10/13 03:18:02     11s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
-[10/13 03:18:02     11s] Loading preference file /home/user/tanisha123/counter_route_postR.enc.dat/gui.pref.tcl ...
+[10/13 03:18:02     11s] Loading preference file /home/user/project/counter_route_postR.enc.dat/gui.pref.tcl ...
 [10/13 03:18:02     11s] **WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
 [10/13 03:18:02     11s] Type 'man IMPOPT-3602' for more detail.
 [10/13 03:18:02     11s] Effort level <high> specified for reg2reg path_group
@@ -428,7 +428,7 @@ Type 'man IMPLF-223' for more detail.
 [10/13 03:18:03     11s] TimeStamp Deleting Cell Server Begin ...
 [10/13 03:18:03     11s] 
 [10/13 03:18:03     11s] TimeStamp Deleting Cell Server End ...
-[10/13 03:18:03     11s] Reading floorplan file - /home/user/tanisha123/counter_route_postR.enc.dat/counter.fp.gz (mem = 1365.3M).
+[10/13 03:18:03     11s] Reading floorplan file - /home/user/project/counter_route_postR.enc.dat/counter.fp.gz (mem = 1365.3M).
 [10/13 03:18:03     11s] % Begin Load floorplan data ... (date=10/13 03:18:03, mem=1347.9M)
 [10/13 03:18:03     11s] *info: reset 29 existing net BottomPreferredLayer and AvoidDetour
 [10/13 03:18:03     11s] Deleting old partition specification.
@@ -442,7 +442,7 @@ Type 'man IMPLF-223' for more detail.
 [10/13 03:18:03     11s] Start create_tracks
 [10/13 03:18:03     11s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
 [10/13 03:18:03     11s]  ... processed partition successfully.
-[10/13 03:18:03     11s] Reading binary special route file /home/user/tanisha123/counter_route_postR.enc.dat/counter.fp.spr.gz (Created by Innovus v21.15-s110_1 on Sat Oct 11 03:07:04 2025, version: 1)
+[10/13 03:18:03     11s] Reading binary special route file /home/user/project/counter_route_postR.enc.dat/counter.fp.spr.gz (Created by Innovus v21.15-s110_1 on Sat Oct 11 03:07:04 2025, version: 1)
 [10/13 03:18:03     11s] Convert 0 swires and 0 svias from compressed groups
 [10/13 03:18:03     11s] 36 swires and 124 svias were compressed
 [10/13 03:18:03     11s] 36 swires and 124 svias were decompressed from small or sparse groups
@@ -450,7 +450,7 @@ Type 'man IMPLF-223' for more detail.
 [10/13 03:18:03     11s] Extracting standard cell pins and blockage ...... 
 [10/13 03:18:03     11s] Pin and blockage extraction finished
 [10/13 03:18:03     11s] % End Load floorplan data ... (date=10/13 03:18:03, total cpu=0:00:00.0, real=0:00:00.0, peak res=1350.5M, current mem=1350.4M)
-[10/13 03:18:03     11s] Reading congestion map file /home/user/tanisha123/counter_route_postR.enc.dat/counter.route.congmap.gz ...
+[10/13 03:18:03     11s] Reading congestion map file /home/user/project/counter_route_postR.enc.dat/counter.route.congmap.gz ...
 [10/13 03:18:03     11s] % Begin Load SymbolTable ... (date=10/13 03:18:03, mem=1350.7M)
 [10/13 03:18:03     11s] routingBox: (0 0) (63220 58580)
 [10/13 03:18:03     11s] coreBox:    (16240 16240) (46980 42340)
@@ -458,7 +458,7 @@ Type 'man IMPLF-223' for more detail.
 [10/13 03:18:03     11s] % End Load SymbolTable ... (date=10/13 03:18:03, total cpu=0:00:00.0, real=0:00:00.0, peak res=1351.7M, current mem=1351.7M)
 [10/13 03:18:03     11s] Loading place ...
 [10/13 03:18:03     11s] % Begin Load placement data ... (date=10/13 03:18:03, mem=1351.7M)
-[10/13 03:18:03     11s] Reading placement file - /home/user/tanisha123/counter_route_postR.enc.dat/counter.place.gz.
+[10/13 03:18:03     11s] Reading placement file - /home/user/project/counter_route_postR.enc.dat/counter.place.gz.
 [10/13 03:18:03     11s] ** Reading stdCellPlacement_binary (Created by Innovus v21.15-s110_1 on Sat Oct 11 03:07:04 2025, version# 2) ...
 [10/13 03:18:03     11s] Read Views for adaptive view pruning ...
 [10/13 03:18:03     11s] Read 0 views from Binary DB for adaptive view pruning
@@ -466,24 +466,24 @@ Type 'man IMPLF-223' for more detail.
 [10/13 03:18:03     11s] Total net length = 3.250e+02 (1.545e+02 1.705e+02) (ext = 1.466e+02)
 [10/13 03:18:03     11s] % End Load placement data ... (date=10/13 03:18:03, total cpu=0:00:00.0, real=0:00:00.0, peak res=1352.5M, current mem=1352.5M)
 [10/13 03:18:03     11s] % Begin Load routing data ... (date=10/13 03:18:03, mem=1352.5M)
-[10/13 03:18:03     11s] Reading routing file - /home/user/tanisha123/counter_route_postR.enc.dat/counter.route.gz.
+[10/13 03:18:03     11s] Reading routing file - /home/user/project/counter_route_postR.enc.dat/counter.route.gz.
 [10/13 03:18:03     11s] Reading Innovus routing data (Created by Innovus v21.15-s110_1 on Sat Oct 11 03:07:04 2025 Format: 20.1) ...
 [10/13 03:18:03     11s] *** Total 29 nets are successfully restored.
 [10/13 03:18:03     11s] *** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1363.3M) ***
 [10/13 03:18:03     11s] % End Load routing data ... (date=10/13 03:18:03, total cpu=0:00:00.0, real=0:00:00.0, peak res=1353.8M, current mem=1353.2M)
 [10/13 03:18:03     11s] TAT_INFO: restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
-[10/13 03:18:03     11s] Reading property file /home/user/tanisha123/counter_route_postR.enc.dat/counter.prop
+[10/13 03:18:03     11s] Reading property file /home/user/project/counter_route_postR.enc.dat/counter.prop
 [10/13 03:18:03     11s] *** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1366.3M) ***
-[10/13 03:18:03     11s] Reading dirtyarea snapshot file /home/user/tanisha123/counter_route_postR.enc.dat/counter.db.da.gz (Create by Innovus v21.15-s110_1 on Sat Oct 11 03:07:04 2025, version: 4).
+[10/13 03:18:03     11s] Reading dirtyarea snapshot file /home/user/project/counter_route_postR.enc.dat/counter.db.da.gz (Create by Innovus v21.15-s110_1 on Sat Oct 11 03:07:04 2025, version: 4).
 [10/13 03:18:03     11s] Set Default Input Pin Transition as 0.1 ps.
-[10/13 03:18:03     11s] eee: readRCCornerMetaData, file read unsuccessful: /home/user/tanisha123/counter_route_postR.enc.dat/extraction/extractionMetaData.gz
+[10/13 03:18:03     11s] eee: readRCCornerMetaData, file read unsuccessful: /home/user/project/counter_route_postR.enc.dat/extraction/extractionMetaData.gz
 [10/13 03:18:03     11s] Extraction setup Started 
 [10/13 03:18:03     11s] 
 [10/13 03:18:03     11s] Trim Metal Layers:
 [10/13 03:18:03     11s] Initializing multi-corner RC extraction with 1 active RC Corners ...
 [10/13 03:18:03     11s] **WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
 [10/13 03:18:03     11s] Type 'man IMPEXT-6202' for more detail.
-[10/13 03:18:03     11s] Reading Capacitance Table File /home/user/tanisha123/counter_route_postR.enc.dat/libs/mmmc/gpdk090_9l.tch ...
+[10/13 03:18:03     11s] Reading Capacitance Table File /home/user/project/counter_route_postR.enc.dat/libs/mmmc/gpdk090_9l.tch ...
 [10/13 03:18:03     11s] **ERROR: (IMPEXT-2715):	Syntax Error in line 1
 **ERROR: (IMPEXT-2677):	Multi-corner RC initialization is aborted because of previously-reported errors. Use the reason provided in the error message(s) to resolve this issue and use the set_analysis_view command to invoke multi-corner initialization again.
 Start generating vias ..
@@ -499,7 +499,7 @@ Start generating vias ..
 [10/13 03:18:03     11s] Initializing multi-corner RC extraction with 1 active RC Corners ...
 [10/13 03:18:03     11s] **WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
 [10/13 03:18:03     11s] Type 'man IMPEXT-6202' for more detail.
-[10/13 03:18:03     11s] Reading Capacitance Table File /home/user/tanisha123/counter_route_postR.enc.dat/libs/mmmc/gpdk090_9l.tch ...
+[10/13 03:18:03     11s] Reading Capacitance Table File /home/user/project/counter_route_postR.enc.dat/libs/mmmc/gpdk090_9l.tch ...
 [10/13 03:18:03     11s] **ERROR: (IMPEXT-2715):	Syntax Error in line 1
 **ERROR: (IMPEXT-2677):	Multi-corner RC initialization is aborted because of previously-reported errors. Use the reason provided in the error message(s) to resolve this issue and use the set_analysis_view command to invoke multi-corner initialization again.
 % Begin Load power constraints ... (date=10/13 03:18:03, mem=1360.7M)
